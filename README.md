@@ -56,15 +56,15 @@
 
 ## Скачать приложение
 
-Актуальная сборка — **Notomancy 0.1.4 Beta**. [Все релизы, примечания и контрольные суммы](https://github.com/MaestroKotikoff/notomancy/releases).
+Актуальная сборка — **Notomancy 0.1.5 Beta**. [Все релизы, примечания и контрольные суммы](https://github.com/MaestroKotikoff/notomancy/releases).
 
 | Платформа | Установщик | Требования |
 | --- | --- | --- |
-| macOS | [DMG](https://github.com/MaestroKotikoff/notomancy/releases/download/v0.1.4-beta/Notomancy-macOS-0.1.4-universal.dmg) | macOS 13+, Intel или Apple Silicon |
-| Windows | [EXE](https://github.com/MaestroKotikoff/notomancy/releases/download/v0.1.4-beta/Notomancy-Windows-0.1.4-x64-setup.exe) | Windows x64, установщик WebView2 в комплекте |
-| Android | [APK](https://github.com/MaestroKotikoff/notomancy/releases/download/v0.1.4-beta/Notomancy-Android-0.1.4-arm64.apk) | Android 7.0+, ARM64 |
+| macOS | [DMG](https://github.com/MaestroKotikoff/notomancy/releases/download/v0.1.5-beta/Notomancy-macOS-0.1.5-universal.dmg) | macOS 13+, Intel или Apple Silicon |
+| Windows | [EXE](https://github.com/MaestroKotikoff/notomancy/releases/download/v0.1.5-beta/Notomancy-Windows-0.1.5-x64-setup.exe) | Windows x64, установщик WebView2 в комплекте |
+| Android | [APK](https://github.com/MaestroKotikoff/notomancy/releases/download/v0.1.5-beta/Notomancy-Android-0.1.5-arm64.apk) | Android 7.0+, ARM64 |
 
-Чтение нот, гаммы, аккорды, слух и теория доступны без интернета сразу после установки. Результаты сохраняются на устройстве. Для синхронизации, кабинета и сетевой игры нажмите **«Подключиться»**. Подробности об установке и подписях сборок есть в [описании релиза](https://github.com/MaestroKotikoff/notomancy/releases/tag/v0.1.4-beta).
+Чтение нот, гаммы, аккорды, слух и теория доступны без интернета сразу после установки. Результаты сохраняются на устройстве. Для синхронизации, кабинета и сетевой игры нажмите **«Подключиться»**. Подробности об установке и подписях сборок есть в [описании релиза](https://github.com/MaestroKotikoff/notomancy/releases/tag/v0.1.5-beta).
 
 ## English
 
@@ -76,7 +76,7 @@
 - **Race or explore** in Keys Race and Road to the Academy. Play from the score to accelerate or move a token. The Piano Hall also has mini-games, including Echo and Catch the Rhythm. Practise with bots or play ranked matches with others.
 - **Teach and learn** with exercise and written assignments, a lesson calendar and progress tracking.
 
-Offline practice is available from the first launch. Choose **Connect** for account sync, the teaching cabinet and multiplayer. See the [installation notes and downloads](https://github.com/MaestroKotikoff/notomancy/releases/tag/v0.1.4-beta) or [open the academy in English](https://notomancy.ru/en/).
+Offline practice is available from the first launch. Choose **Connect** for account sync, the teaching cabinet and multiplayer. See the [installation notes and downloads](https://github.com/MaestroKotikoff/notomancy/releases/tag/v0.1.5-beta) or [open the academy in English](https://notomancy.ru/en/).
 
 ## Обратная связь · Feedback
 
