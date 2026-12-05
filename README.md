@@ -32,6 +32,10 @@
 - **[Фортепианный зал](https://notomancy.ru/piano-room)** — общий зал и отдельные комнаты, где можно играть вместе, слушать других или проводить урок. Есть чат, друзья, личные сообщения и 3D-фоны, которые реагируют на игру.
 - **[Музыкальная экспедиция](https://notomancy.ru/expedition?mode=expedition)** — выбирайте маршрут по карте, отвечайте на вопросы о музыке и собирайте печати.
 - **[Музыкальная башня](https://notomancy.ru/expedition?mode=tower)** — поднимайтесь по этажам, отвечая на общие вопросы. За быстрый правильный ответ начисляется больше очков.
+- **[Мини-игры в зале](https://notomancy.ru/piano-room)** — «Эхо», «Мелодия по цепочке», «Поймай ритм», «Собери аккорд» и импровизация с ботом. В зале есть таблицы результатов и рейтинговые дуэли «Эхо».
+- **[Гонка на клавишах](https://notomancy.ru/music-games?game=race)** — играйте фразы с листа, чтобы разгоняться. Заезды повышают уровень гаража и открывают машины и достижения.
+- **[Дорога к Академии](https://notomancy.ru/music-games?game=board)** — настольная игра на карте из 90 клеток. На развилке маршрут выбирается первой нотой, за быстро сыгранную фразу можно получить бонусный шаг.
+- В [онлайн-режимах](https://notomancy.ru/online) доступны дружеские партии с ботами и отдельные таблицы рейтингов для разных игр.
 - **Учебный кабинет** — преподаватели могут назначать упражнения и текстовые задания, планировать занятия в календаре и видеть результаты. Ученики получают задания и следят за своим прогрессом.
 
 ## Скриншоты
@@ -45,6 +49,10 @@
 | Фортепианный зал · Piano Hall | Музыкальная экспедиция · Music Expedition |
 | --- | --- |
 | [![Игра в Фортепианном зале с трёхмерным фоном](docs/screenshots/piano-hall.webp)](docs/screenshots/piano-hall.webp) | [![Карта Музыкальной экспедиции](docs/screenshots/expedition.webp)](docs/screenshots/expedition.webp) |
+
+| Гонка на клавишах · Keys Race | Дорога к Академии · Road to the Academy | Мини-игры · Piano Hall mini-games |
+| --- | --- | --- |
+| [![Гонка с нотным заданием и экранной клавиатурой](docs/screenshots/race.webp)](docs/screenshots/race.webp) | [![Развилка на карте с двумя нотными фразами](docs/screenshots/road.webp)](docs/screenshots/road.webp) | [![Меню мини-игр в Фортепианном зале](docs/screenshots/mini-games.webp)](docs/screenshots/mini-games.webp) |
 
 ## Скачать приложение
 
@@ -65,6 +73,7 @@
 - **Practise** sight-reading, scales, chords and melodies. Train your ear with intervals, modes, chord progressions and dictation, or sing into the microphone in supported exercises.
 - **Explore** interactive theory, exams and the Music Atlas, with articles about musical styles, musicians and works.
 - **Play together** in the Piano Hall, follow routes and collect seals in Music Expedition, or race through shared questions in Music Tower.
+- **Race or explore** in Keys Race and Road to the Academy. Play from the score to accelerate or move a token. The Piano Hall also has mini-games, including Echo and Catch the Rhythm. Practise with bots or play ranked matches with others.
 - **Teach and learn** with exercise and written assignments, a lesson calendar and progress tracking.
 
 Offline practice is available from the first launch. Choose **Connect** for account sync, the teaching cabinet and multiplayer. See the [installation notes and downloads](https://github.com/MaestroKotikoff/notomancy/releases/tag/v0.1.4-beta) or [open the academy in English](https://notomancy.ru/en/).
